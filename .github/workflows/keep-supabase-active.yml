@@ -2,8 +2,8 @@ name: Keep Supabase active
 
 on:
   schedule:
-    # Three real database requests each day. Times are UTC.
-    - cron: "17 1,9,17 * * *"
+    # Query the database every three hours, away from the top of the hour. Times are UTC.
+    - cron: "37 2,5,8,11,14,17,20,23 * * *"
     # Keep this public scheduled workflow enabled during long photo-upload gaps.
     - cron: "43 3 1 * *"
   workflow_dispatch:
